@@ -1,0 +1,23 @@
+# Email Configuration Template
+# Copy these variables to your .env.local file
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASS=your-app-password
+SMTP_FROM="SenseLive EMS" <your-email@gmail.com>
+
+# Internal team email (where quotes are forwarded)
+INTERNAL_EMAIL=quotes@senselive.com
+
+# Setup Instructions for Gmail:
+# 1. Enable 2-factor authentication on your Google account
+# 2. Go to Google Account Settings > Security > App Passwords
+# 3. Generate a new App Password for "Mail"
+# 4. Use the generated App Password (not your regular password) as SMTP_PASS
+# 5. Copy all variables above to your .env.local file
+
+# Alternative Email Services:
+# - Outlook/Hotmail: smtp-mail.outlook.com:587
+# - Yahoo: smtp.mail.yahoo.com:587
+# - Custom SMTP: Use your hosting provider's SMTP settings
